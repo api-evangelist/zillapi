@@ -1,4 +1,4 @@
-# Zillapi
+# ZillAPI
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,17 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Independent third-party provider of Zillow-sourced U.S. residential property data via a REST API, hosted MCP server, and agent skills. Returns ~300+ fields per property including price, Zestimate, rent Zestimate, photos, schools, taxes, and full price history, plus listing search, building extraction, async batch jobs, and signed webhooks.
+ZillAPI is an independent provider of U.S. residential property data through a REST API, a hosted MCP server and agent skills: property records, Zestimates (when Zillow has one), photos, schools, tax and price history, listing search, async batch jobs and signed webhooks. Uses publicly available Zillow data retrieved by automated tools. Not affiliated with Zillow Group. ZillAPI is run by Zero Point Studio d.o.o., headquartered in Zagreb, Croatia; its data covers the US market.
 
 **Areas:** Real Estate · PropTech · Property Data · Zillow · Zestimate · Valuation · AVM · Listings · MCP · AI Agents · REST API
 
-## Zillapi on APIs.io
+## ZillAPI on APIs.io
 
-Everything profiled for Zillapi is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/zillapi/](https://apis.io/providers/zillapi/)** — or go straight to one of the APIs or properties below.
+Everything profiled for ZillAPI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/zillapi/](https://apis.io/providers/zillapi/)** — or go straight to one of the APIs or properties below.
 
 ### APIs (7)
 
-- [Zillapi Account API](https://apis.io/apis/zillapi/zillapi-account-api/) — The Account API from Zillapi — 2 operation(s) for account.
+- [ZillAPI Account API](https://apis.io/apis/zillapi/zillapi-account-api/) — The Account API from Zillapi — 2 operation(s) for account.
 - [Zillapi Buildings API](https://apis.io/apis/zillapi/zillapi-buildings-api/) — The Buildings API from Zillapi — 1 operation(s) for buildings.
 - [Zillapi Jobs API](https://apis.io/apis/zillapi/zillapi-jobs-api/) — The Jobs API from Zillapi — 3 operation(s) for jobs.
 - [Zillapi Listings API](https://apis.io/apis/zillapi/zillapi-listings-api/) — The Listings API from Zillapi — 4 operation(s) for listings.
@@ -103,7 +103,29 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Zillapi Agentic Access](https://apis.io/agentic-access/zillapi/zillapi-agentic-access/)
+- [ZillAPI Agentic Access](https://apis.io/agentic-access/zillapi/zillapi-agentic-access/)
+
+#### JSON Schema (11)
+
+The data models the API reads and writes.
+
+- [BatchPropertyRequest](https://apis.io/schemas/zillapi/zillapi-batch-property-request/)
+- [BuildingUnit](https://apis.io/schemas/zillapi/zillapi-building-unit/)
+- [Job](https://apis.io/schemas/zillapi/zillapi-job/)
+- [Me](https://apis.io/schemas/zillapi/zillapi-me/)
+- [SearchRequest](https://apis.io/schemas/zillapi/zillapi-search-request/)
+- [SearchWithDetailsRequest](https://apis.io/schemas/zillapi/zillapi-search-with-details-request/)
+- [UsageRow](https://apis.io/schemas/zillapi/zillapi-usage-row/)
+- [Webhook](https://apis.io/schemas/zillapi/zillapi-webhook/)
+- [WebhookCreate](https://apis.io/schemas/zillapi/zillapi-webhook-create/)
+- [WebhookCreated](https://apis.io/schemas/zillapi/zillapi-webhook-created/)
+- [WebhookDelivery](https://apis.io/schemas/zillapi/zillapi-webhook-delivery/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Zillapi Context](https://apis.io/jsonld/zillapi/zillapi-context/)
 
 #### Collections (7)
 
@@ -117,37 +139,58 @@ Postman and Open Collection request collections.
 - [Zillapi: Zillow property data Search API](https://apis.io/collections/zillapi/open-zillapi-search-api/)
 - [Zillapi: Zillow property data Webhooks API](https://apis.io/collections/zillapi/open-zillapi-webhooks-api/)
 
-#### Overlays (1)
+#### Overlays (8)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Zillapi Openapi Overlay](https://apis.io/overlays/zillapi/zillapi-openapi-overlay/)
+- [ZillAPI Account Api Phrasing Overlay](https://apis.io/overlays/zillapi/zillapi-account-api-phrasing-overlay/)
+- [ZillAPI Buildings Api Phrasing Overlay](https://apis.io/overlays/zillapi/zillapi-buildings-api-phrasing-overlay/)
+- [ZillAPI Jobs Api Phrasing Overlay](https://apis.io/overlays/zillapi/zillapi-jobs-api-phrasing-overlay/)
+- [ZillAPI Listings Api Phrasing Overlay](https://apis.io/overlays/zillapi/zillapi-listings-api-phrasing-overlay/)
+- [ZillAPI Openapi Overlay](https://apis.io/overlays/zillapi/zillapi-openapi-overlay/)
+- [ZillAPI Properties Api Phrasing Overlay](https://apis.io/overlays/zillapi/zillapi-properties-api-phrasing-overlay/)
+- [ZillAPI Search Api Phrasing Overlay](https://apis.io/overlays/zillapi/zillapi-search-api-phrasing-overlay/)
+- [ZillAPI Webhooks Api Phrasing Overlay](https://apis.io/overlays/zillapi/zillapi-webhooks-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [ZillAPI API Rules](https://apis.io/rules/zillapi/zillapi-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Zillapi Authentication](https://apis.io/security/zillapi/zillapi-authentication/)
-- [Zillapi Domain Security](https://apis.io/security/zillapi/zillapi-domain-security/)
-- [Zillapi Vulnerability Disclosure](https://apis.io/security/zillapi/zillapi-vulnerability-disclosure/)
+- [ZillAPI Authentication](https://apis.io/security/zillapi/zillapi-authentication/)
+- [ZillAPI Domain Security](https://apis.io/security/zillapi/zillapi-domain-security/)
+- [ZillAPI Vulnerability Disclosure](https://apis.io/security/zillapi/zillapi-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Zillapi Scopes](https://apis.io/scopes/zillapi/zillapi-scopes/)
+- [ZillAPI Scopes](https://apis.io/scopes/zillapi/zillapi-scopes/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (3)
 
 Published plans, tiers and prices.
 
-- [Zillapi Plans](https://apis.io/plans/zillapi/zillapi-plans/)
+- [ZillAPI Plans](https://apis.io/plans/zillapi/zillapi-plans/)
+- [ZillAPI Plans Pricing](https://apis.io/plans/zillapi/zillapi-plans-pricing/)
+- [ZillAPI Price Estimates](https://apis.io/plans/zillapi/zillapi-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Zillapi Rate Limits](https://apis.io/rate-limits/zillapi/zillapi-rate-limits/)
+- [ZillAPI Rate Limits](https://apis.io/rate-limits/zillapi/zillapi-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [ZillAPI Finops](https://apis.io/finops/zillapi/zillapi-finops/)
 
 ## Where to find this API
 
@@ -167,18 +210,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 63.9** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 68.4** — exemplar · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 85.0 |
-| Contract quality | 60.8 |
-| Contract governance | 18.2 |
-| Operational transparency | 52.6 |
+| Contract quality | 68.4 |
+| Contract governance | 31.8 |
+| Operational transparency | 50.0 |
 | Developer ergonomics | 64.3 |
-| Access clarity | 76.3 |
+| Access clarity | 83.0 |
 
-**Agent readiness 58.3** — agent-ready (gated down from agent-native)
+**Agent readiness 60.8** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -188,13 +231,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | verified |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
-| Error Semantics | documented (partial credit) |
+| Error Semantics | verified |
 | OpenAPI Examples | documented (partial credit) |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | yes |
 | Well Known Catalog | yes |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
@@ -203,6 +246,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 40.2** — Horizontal (data, software, accessibility, platform)
 
@@ -212,7 +260,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Zillapi: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for ZillAPI: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
